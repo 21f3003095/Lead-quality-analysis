@@ -22,7 +22,7 @@ Lead dispositions were grouped into:
 - **Bad:** Unable to Contact, Invalid Profile, Doesn't Qualify
 - **Unknown:** Remaining dispositions without a definitive good/bad outcome
 
-The raw workbook is not included in this public repository because it contains personal information.
+The dataset workbook is included at [data/Analyst_case_study_dataset.xls](data/Analyst_case_study_dataset.xls). Please ensure this file does not expose personal or confidential information before keeping the repository public.
 
 ## Analysis Workflow
 
@@ -72,7 +72,7 @@ These are observational comparisons. They do not establish that a campaign, chan
 
 ![Quality rate by debt level](visuals/Quality%20Rate%20by%20Debt%20Level.png)
 
-![Quality by phone verification score](visuals/Quality%20by%20Phone%20Verification%20Score%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20(available%20for%20recent%20leads%20only).png)
+![Quality by phone verification score — available for recent leads only](<visuals/Quality by Phone Verification Score                          (available for recent leads only).png>)
 
 ![Additional analysis](visuals/new.png)
 
@@ -114,7 +114,7 @@ Lead-quality-analysis/
 - [Case study report](reports/lead%20quality%20analysis.pdf)
 - [Assignment brief](data/Directives.pdf)
 
-The original dataset is intentionally excluded to protect personal information.
+The dataset workbook is stored in the `data/` folder. Review it for personal or confidential information before sharing the repository publicly.
 
 ## Limitations
 
