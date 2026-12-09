@@ -22,7 +22,7 @@ Lead dispositions were grouped into:
 - **Bad:** Unable to Contact, Invalid Profile, Doesn't Qualify
 - **Unknown:** Remaining dispositions without a definitive good/bad outcome
 
-The dataset workbook is included at [data/Analyst_case_study_dataset.xls](data/Analyst_case_study_dataset.xls). Please ensure this file does not expose personal or confidential information before keeping the repository public.
+The source workbook, `Analyst_case_study_dataset.xls`, is kept in the local `data/` folder for analysis. It is not committed to this public repository because it may contain personal or confidential information.
 
 ## Analysis Workflow
 
@@ -72,7 +72,7 @@ These are observational comparisons. They do not establish that a campaign, chan
 
 ![Quality rate by debt level](visuals/Quality%20Rate%20by%20Debt%20Level.png)
 
-![Quality by phone verification score — available for recent leads only](<visuals/Quality by Phone Verification Score                          (available for recent leads only).png>)
+![Quality by phone verification score — available for recent leads only](visuals/quality-by-phone-verification-score.png)
 
 ![Additional analysis](visuals/new.png)
 
@@ -92,6 +92,7 @@ Lead-quality-analysis/
 ├── README.md
 ├── .gitignore
 ├── data/
+│   ├── Analyst_case_study_dataset.xls  # local source file; not committed publicly
 │   └── Directives.pdf
 ├── reports/
 │   └── lead quality analysis.pdf
@@ -103,18 +104,19 @@ Lead-quality-analysis/
     ├── Monthly Quality Rate Trends.png
     ├── Publisher Campaign(Online vs Call Center).png
     ├── Quality Rate by Debt Level.png
-    ├── Quality by Phone Verification Score (available for recent leads only).png
     ├── Traffic Partner.png
-    ├── lead quality analysis.pdf
-    └── new.png
+    ├── quality-by-phone-verification-score.png
+    ├── new.png
+    └── lead quality analysis.pdf
 ```
 
+The Excel workbook is part of the local project structure but is intentionally excluded from the public GitHub repository to avoid exposing personal or confidential data.
 ## Project Files
 
 - [Case study report](reports/lead%20quality%20analysis.pdf)
 - [Assignment brief](data/Directives.pdf)
 
-The dataset workbook is stored in the `data/` folder. Review it for personal or confidential information before sharing the repository publicly.
+The source workbook `Analyst_case_study_dataset.xls` is kept locally in `data/` and is excluded from the public repository because it may contain personal or confidential information.
 
 ## Limitations
 
