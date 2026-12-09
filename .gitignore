@@ -1,0 +1,12 @@
+# Sensitive source data
+*.xls
+*.xlsx
+*.csv
+
+# Local environments and notebook checkpoints
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
