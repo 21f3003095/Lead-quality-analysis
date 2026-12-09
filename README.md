@@ -92,7 +92,7 @@ Lead-quality-analysis/
 ├── README.md
 ├── .gitignore
 ├── data/
-│   ├── Analyst_case_study_dataset.xls  # local source file; not committed publicly
+│   ├── Analyst_case_study_dataset.xls 
 │   └── Directives.pdf
 ├── reports/
 │   └── lead quality analysis.pdf
